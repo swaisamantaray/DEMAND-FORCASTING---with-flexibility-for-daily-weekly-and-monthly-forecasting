@@ -1,0 +1,6 @@
+product_id,SARIMA_RMSE,SARIMA_MAE,SARIMA_MAPE,Prophet_RMSE,Prophet_MAE,Prophet_MAPE,XGB_RMSE,XGB_MAE,XGB_MAPE,LSTM_RMSE,LSTM_MAE,LSTM_MAPE
+1,,,,,,,,,,,,
+2,,,,,,,,,,,,
+3,,,,,,,,,,,,
+4,,,,,,,,,,,,
+5,,,,,,,,,,,,
